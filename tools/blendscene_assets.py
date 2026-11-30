@@ -32,7 +32,7 @@ SCENES = {
         "version": "v2",
         "release_tag": "car-scene-assets-v2",
         "archive": "car_scene_assets_v2.zip",
-        "url": ("https://github.com/George-Lin-encx/isos-mujoco-sim/releases/download/"
+        "url": ("https://github.com/Island-Team/isos-mujoco-sim/releases/download/"
                 "car-scene-assets-v2/car_scene_assets_v2.zip"),
         "sha256": "f0a2a77673272f0671cf2bba14470215ed9f6315ca072af4e030298626e3b556",
         "blend": "0001.blend",

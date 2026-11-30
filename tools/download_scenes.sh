@@ -20,7 +20,7 @@ root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 # from your own mirror instead, export the env vars (or edit these lines):
 #   CAR_SCENE_ASSETS_URL=https://your-mirror/car_scene_assets_v2.zip \
 #   CAR_SCENE_ASSETS_SHA256=<sha256> ./tools/download_scenes.sh car
-CAR_SCENE_ASSETS_URL="${CAR_SCENE_ASSETS_URL:-https://github.com/George-Lin-encx/isos-mujoco-sim/releases/download/car-scene-assets-v2/car_scene_assets_v2.zip}"
+CAR_SCENE_ASSETS_URL="${CAR_SCENE_ASSETS_URL:-https://github.com/Island-Team/isos-mujoco-sim/releases/download/car-scene-assets-v2/car_scene_assets_v2.zip}"
 CAR_SCENE_ASSETS_SHA256="${CAR_SCENE_ASSETS_SHA256:-f0a2a77673272f0671cf2bba14470215ed9f6315ca072af4e030298626e3b556}"
 
 download_car() {
